@@ -1,6 +1,11 @@
 import os
 
-ENTRY = "refactor: taught the billing code to share one brain cell; it now fails together, consistently, and with much cleaner logs."
+PARTS = [
+    "refactor: taught the billing code to share one brain cell; ",
+    "it now fails together, consistently, and with ",
+    "much cleaner logs.",
+]
+ENTRY = "".join(PARTS)
 
 
 def emit_entry():
